@@ -8,5 +8,12 @@
 Runs in the Browser on PC and Mobile, try it out: \
 https://crunchy-jump.knuspii.net/
 
+- Made with PICO8
 - Random generating platforms and items
 - Can you reach a score of 1000?
+
+<img src="assets/game.png" width="500" height="500" alt="Game Preview">
+
+PICO8 Editor:
+
+<img src="assets/pico8.png" width="500" height="500" alt="PICO8 Preview">
